@@ -13,6 +13,7 @@ I build tools, write, and go deep on Postgres internals, performance, and operat
 - 🌈 [pg_ash](https://github.com/NikolayS/pg_ash) — Active Session History for Postgres — wait event sampling with zero bloat.
 - 🔺 [pgPrism](https://github.com/NikolayS/pgprism) — Tiny, zero-dependency PostgreSQL EXPLAIN plan visualizer and JSON-to-text translator ([live](https://pgprism.dev/)).
 - 🏙️ [PGSimCity](https://github.com/NikolayS/PGSimCity) — An explorable 3D city that shows how Postgres actually works ([live](https://nikolays.github.io/PGSimCity/)).
+- 🌃 [PGSimCity • Night Shift](https://github.com/NikolayS/PGSimCity-NightShift) — A first-person PostgreSQL incident game set in a rain-soaked city ([play](https://nikolays.github.io/PGSimCity-NightShift/)).
 - 🔥 [pgroast](https://github.com/NikolayS/pgroast) — AI devil’s advocate for Postgres proposals: challenges the idea and design, not the code.
 - 🎬 [pgfilm](https://github.com/NikolayS/pgfilm) — Procedurally generated short films about Postgres: every frame drawn by code, synthesized music, claims verified against primary sources.
 - 🌿 [samogrow](https://github.com/NikolayS/samogrow) — A self-hosted, AI-controlled indoor herb garden built from a camera, smart plugs, and one Bun service ([brief](https://nikolays.github.io/samogrow/)).
