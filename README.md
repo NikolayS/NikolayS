@@ -16,7 +16,6 @@ I build tools, write, and go deep on Postgres internals, performance, and operat
 - 🌃 [PGSimCity • Night Shift](https://github.com/NikolayS/PGSimCity-NightShift) — A first-person PostgreSQL incident game set in a rain-soaked city ([play](https://nikolays.github.io/PGSimCity-NightShift/)).
 - 🔥 [pgroast](https://github.com/NikolayS/pgroast) — AI devil’s advocate for Postgres proposals: challenges the idea and design, not the code.
 - 🎬 [pgfilm](https://github.com/NikolayS/pgfilm) — Procedurally generated short films about Postgres: every frame drawn by code, synthesized music, claims verified against primary sources.
-- 🌿 [samogrow](https://github.com/NikolayS/samogrow) — A self-hosted, AI-controlled indoor herb garden built from a camera, smart plugs, and one Bun service ([brief](https://nikolays.github.io/samogrow/)).
 - 🖥️ [samohost](https://github.com/NikolayS/samohost) — Operator-local CLI for provisioning hardened Linux VMs, deploying apps, and creating per-branch preview environments.
 - 🎥 [samograph](https://github.com/NikolayS/samograph) — Lets AI agents join Zoom and Google Meet calls to listen, respond, and take action in real time.
 - 📝 [samospec](https://github.com/NikolayS/samospec) — Git-native CLI for multi-AI spec creation and iterative refinement.
@@ -32,10 +31,11 @@ I build tools, write, and go deep on Postgres internals, performance, and operat
 - 🧱 [sqlever](https://github.com/NikolayS/sqlever) — Sqitch-compatible Postgres migration tool with static analysis and zero-downtime migrations.
 - 📊 [pgseries](https://github.com/NikolayS/pgseries) — A light alternative to TimescaleDB that works in any Postgres: pure SQL/PLpgSQL time-series for PG17+ ([brief](https://nikolays.github.io/pgseries/)).
 
-## Games beyond Postgres
+## Fun projects
 
 - 🤿 [One Breath](https://github.com/NikolayS/one-breath) — A browser-based freediving simulator with real-world dive sites, multiple disciplines, an equipment shop, and a field guide ([play](https://nikolays.github.io/one-breath/)).
 - ☕ [simbucks](https://github.com/NikolayS/simbucks) — A first-person barista simulator in the browser: run an airport coffee kiosk through the morning rush ([play](https://nikolays.github.io/simbucks/)).
+- 🌿 [samogrow](https://github.com/NikolayS/samogrow) — A self-hosted, AI-controlled indoor herb garden built from a camera, smart plugs, and one Bun service ([brief](https://nikolays.github.io/samogrow/)).
 
 ## PostgresAI
 
