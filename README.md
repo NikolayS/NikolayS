@@ -28,10 +28,14 @@ I build tools, write, and go deep on Postgres internals, performance, and operat
 
 - 🪶 [leandex](https://github.com/NikolayS/leandex) — keep your Postgres indexes lean.
 - 🗞️ [gitzette](https://github.com/NikolayS/gitzette) — Weekly engineering newspaper auto-generated from any GitHub user's activity ([live](https://gitzette.online)).
-- ☕ [simbucks](https://github.com/NikolayS/simbucks) — A first-person barista simulator in the browser: run an airport coffee kiosk through the morning rush ([play](https://nikolays.github.io/simbucks/)).
 - 🛑 [pg_brakes](https://github.com/NikolayS/pg_brakes) — Rust safety gateway between AI agents and Postgres, with bounded reads, certified writes, human approval, and tamper-evident auditing.
 - 🧱 [sqlever](https://github.com/NikolayS/sqlever) — Sqitch-compatible Postgres migration tool with static analysis and zero-downtime migrations.
 - 📊 [pgseries](https://github.com/NikolayS/pgseries) — A light alternative to TimescaleDB that works in any Postgres: pure SQL/PLpgSQL time-series for PG17+ ([brief](https://nikolays.github.io/pgseries/)).
+
+## Games beyond Postgres
+
+- 🤿 [One Breath](https://github.com/NikolayS/one-breath) — A browser-based freediving simulator with real-world dive sites, multiple disciplines, an equipment shop, and a field guide ([play](https://nikolays.github.io/one-breath/)).
+- ☕ [simbucks](https://github.com/NikolayS/simbucks) — A first-person barista simulator in the browser: run an airport coffee kiosk through the morning rush ([play](https://nikolays.github.io/simbucks/)).
 
 ## PostgresAI
 
