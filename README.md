@@ -14,7 +14,6 @@ I build tools, write, and go deep on Postgres internals, performance, and operat
 - 🔺 [pgPrism](https://github.com/NikolayS/pgprism) — Tiny, zero-dependency PostgreSQL EXPLAIN plan visualizer and JSON-to-text translator ([live](https://pgprism.dev/)).
 - 🏙️ [PGSimCity](https://github.com/NikolayS/PGSimCity) — An explorable 3D city that shows how Postgres actually works ([live](https://nikolays.github.io/PGSimCity/)).
 - 🌃 [PGSimCity • Night Shift](https://github.com/NikolayS/PGSimCity-NightShift) — A first-person PostgreSQL incident game set in a rain-soaked city ([play](https://nikolays.github.io/PGSimCity-NightShift/)).
-- 🔥 [pgroast](https://github.com/NikolayS/pgroast) — AI devil’s advocate for Postgres proposals: challenges the idea and design, not the code.
 - 🎬 [pgfilm](https://github.com/NikolayS/pgfilm) — Procedurally generated short films about Postgres: every frame drawn by code, synthesized music, claims verified against primary sources.
 - 🖥️ [samohost](https://github.com/NikolayS/samohost) — Operator-local CLI for provisioning hardened Linux VMs, deploying apps, and creating per-branch preview environments.
 - 🎥 [samograph](https://github.com/NikolayS/samograph) — Lets AI agents join Zoom and Google Meet calls to listen, respond, and take action in real time.
@@ -30,6 +29,10 @@ I build tools, write, and go deep on Postgres internals, performance, and operat
 - 🛑 [pg_brakes](https://github.com/NikolayS/pg_brakes) — Rust safety gateway between AI agents and Postgres, with bounded reads, certified writes, human approval, and tamper-evident auditing.
 - 🧱 [sqlever](https://github.com/NikolayS/sqlever) — Sqitch-compatible Postgres migration tool with static analysis and zero-downtime migrations.
 - 📊 [pgseries](https://github.com/NikolayS/pgseries) — A light alternative to TimescaleDB that works in any Postgres: pure SQL/PLpgSQL time-series for PG17+ ([brief](https://nikolays.github.io/pgseries/)).
+
+### Archived projects
+
+- 🔥 [pgroast](https://github.com/NikolayS/pgroast) — **Archived; no longer active.** AI devil’s advocate for Postgres proposals: challenges the idea and design, not the code.
 
 ## Fun projects
 
